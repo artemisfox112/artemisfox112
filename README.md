@@ -10,11 +10,11 @@ I turn ideas into practical applications, combining artificial intelligence, eng
 
 ## Selected projects
 
-### LocalCommander Community
+### HelioTail Community
 
 Open-source local MCP server for Windows, connecting AI assistants to desktop automation and project workflows with configurable permissions.
 
-[![Windows beta](assets/localcommander-beta.svg)](https://github.com/artemisfox112/LocalCommander-Community/releases) · [Source code](https://github.com/artemisfox112/LocalCommander-Community) · MIT
+[![Windows beta](assets/heliotail-beta.svg)](https://github.com/artemisfox112/HelioTail-Community/releases) · [Source code](https://github.com/artemisfox112/HelioTail-Community) · MIT
 
 ### Echo Voice
 
