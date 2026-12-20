@@ -1,16 +1,25 @@
-## Hi there 👋
+<h1 align="center">Artemis Fox</h1>
+<p align="center"><strong>Independent Developer &amp; AI Product Creator</strong></p>
+<p align="center"><em>Building software. Exploring science. Creating new possibilities.</em></p>
 
-<!--
-**artemisfox112/artemisfox112** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
 
-Here are some ideas to get you started:
+I'm an independent developer focused on AI-assisted software development, desktop automation, real-time communication and interactive science experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I turn ideas into practical applications, combining artificial intelligence, engineering and product design.
+
+## Selected projects
+
+### Echo Voice
+
+Real-time voice communication, screen sharing and messaging.
+
+[![Windows releases](assets/echo-voice-releases.svg)](https://github.com/artemisfox112/echo-voice-downloads/releases)
+
+## Areas of interest
+
+`Artificial Intelligence` · `MCP` · `Desktop Automation` · `WebRTC` · `Cloud Infrastructure` · `Game Development` · `Science Communication` · `Open Source`
+
+---
+
+<p align="center"><em>Curiosity drives progress.</em></p>
